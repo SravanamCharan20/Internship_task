@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Latto Cafe</title>
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg">
+      <div class="container">
+        <a class="navbar-brand brand" href="index.html">Latto Cafe</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Menu
+              </a>
+              <ul class="dropdown-menu">
+                <li>
+                  <a class="dropdown-item" href="about.html#coffee"
+                    >Coffee &amp; Drinks</a
+                  >
+                </li>
+                <li>
+                  <a class="dropdown-item" href="about.html#food"
+                    >Food &amp; Pastries</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="about.html#menu">Full Menu</a>
+                </li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+          <a class="btn btn-brand btn-sm px-3" href="#contactForm"
+            >Order Online</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header">
+      <div class="container">
+        <p class="eyebrow mb-2">Contact</p>
+        <h1 class="mb-2">Visit us, or send a message</h1>
+        <p class="fs-5 mb-0" style="max-width: 34rem">
+          We'll get back to you within one business day.
+        </p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-4">
+            <div class="contact-line mb-4">
+              <h2 class="h6 mb-1"><i class="bi bi-geo-alt me-2"></i>Address</h2>
+              <p class="text-muted-warm mb-0">
+                14 Mill Lane<br />Riverside, Hyderabad
+              </p>
+            </div>
+            <div class="contact-line mb-4">
+              <h2 class="h6 mb-1"><i class="bi bi-envelope me-2"></i>Email</h2>
+              <p class="text-muted-warm mb-0">hello@lattocafe.example</p>
+            </div>
+            <div class="contact-line mb-4">
+              <h2 class="h6 mb-1"><i class="bi bi-telephone me-2"></i>Phone</h2>
+              <p class="text-muted-warm mb-0">+91 98765 43210</p>
+            </div>
+            <div class="contact-line">
+              <h2 class="h6 mb-1"><i class="bi bi-clock me-2"></i>Hours</h2>
+              <p class="text-muted-warm mb-0">Mon – Sun, 7:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+
+          <div class="col-lg-8">
+            <form id="contactForm" class="row g-3" novalidate>
+              <div class="col-md-6">
+                <label for="firstName" class="form-label">First name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="firstName"
+                  required
+                />
+                <div class="invalid-feedback">
+                  Please enter your first name.
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="lastName" class="form-label">Last name</label>
+                <input
+                  type="text"
+                  class="form-control"
+                  id="lastName"
+                  required
+                />
+                <div class="invalid-feedback">Please enter your last name.</div>
+              </div>
+
+              <div class="col-md-6">
+                <label for="email" class="form-label">Email</label>
+                <input type="email" class="form-control" id="email" required />
+                <div class="invalid-feedback">
+                  Please enter a valid email address.
+                </div>
+              </div>
+              <div class="col-md-6">
+                <label for="reason" class="form-label"
+                  >Reason for contact</label
+                >
+                <select class="form-select" id="reason" required>
+                  <option value="" selected disabled>Choose...</option>
+                  <option>Table reservation</option>
+                  <option>Online order</option>
+                  <option>Feedback</option>
+                  <option>Something else</option>
+                </select>
+                <div class="invalid-feedback">Please choose an option.</div>
+              </div>
+
+              <div class="col-12">
+                <label for="message" class="form-label">Message</label>
+                <textarea
+                  class="form-control"
+                  id="message"
+                  rows="4"
+                  required
+                  minlength="10"
+                ></textarea>
+                <div class="invalid-feedback">
+                  Please enter at least 10 characters.
+                </div>
+              </div>
+
+              <div class="col-12">
+                <button class="btn btn-brand btn-lg px-4" type="submit">
+                  Send message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div
+      class="modal fade"
+      id="successModal"
+      tabindex="-1"
+      aria-labelledby="successModalLabel"
+      aria-hidden="true"
+    >
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-body text-center p-5">
+            <h2 class="h4 mb-2" id="successModalLabel">Message sent</h2>
+            <p class="text-muted-warm mb-4">
+              Thanks for reaching out — we'll reply within one business day.
+            </p>
+            <button
+              type="button"
+              class="btn btn-brand px-4"
+              data-bs-dismiss="modal"
+            >
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+      <div
+        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
+      >
+        <span class="brand fs-5">Latto Cafe</span>
+        <ul class="nav">
+          <li class="nav-item">
+            <a class="nav-link px-2" href="index.html">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-2" href="about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link px-2" href="contact.html">Contact</a>
+          </li>
+        </ul>
+        <span>&copy; 2026 Latto Cafe</span>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
